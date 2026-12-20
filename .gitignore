@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.wav
+generation_log.json
+.DS_Store
